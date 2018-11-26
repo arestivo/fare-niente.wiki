@@ -68,3 +68,18 @@ The code has been carefully added in small steps to allow students to understand
 * Features that allow the modification of the database were added.
 * It is now possible to add lists, add and delete items, and signup.
 * New functions that modify data in the database were added in the _database_ folder.
+
+### 8. Ajax 
+[View](https://github.com/arestivo/fare-niente/tree/8-ajax | [Changes](https://github.com/arestivo/fare-niente/commit/4d9973c88ff026e8b131ffe6c52d2f4e60ce4ebc)
+
+* An _api_ folder was added for Ajax requests.
+* A _js_ folder was created to store Javascript code.
+* It is now possible to toggle an item state via Ajax.
+
+### 9. Messages 
+
+[View](https://github.com/arestivo/fare-niente/tree/9-messages | [Changes](https://github.com/arestivo/fare-niente/commit/cde20916d89b203ee7938eabca744aa182b216d5)
+
+* The _header_ template now outputs messages stored in the session.
+* Actions store messages in the session.
+* CSS was added to style the messages.
