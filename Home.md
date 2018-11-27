@@ -8,11 +8,11 @@ A simple todo list in vanilla PHP.
 
 ## Navigation
 
-![Navigation](https://raw.githubusercontent.com/arestivo/fare-niente-php/master/documentation/navigation.png)
+![Navigation](https://raw.githubusercontent.com/arestivo/fare-niente/master/documentation/navigation.png)
 
 ## Database
 
-![Database](https://raw.githubusercontent.com/arestivo/fare-niente-php/master/documentation/database.png)
+![Database](https://raw.githubusercontent.com/arestivo/fare-niente/master/documentation/database.png)
 
 ## Steps
 
