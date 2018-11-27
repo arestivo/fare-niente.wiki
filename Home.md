@@ -4,7 +4,7 @@ A simple todo list in vanilla PHP.
 
 ## Mockups
 
-![Mockup](https://raw.githubusercontent.com/arestivo/fare-niente-php/master/documentation/mockups.png)
+![Mockup](https://raw.githubusercontent.com/arestivo/fare-niente/master/documentation/mockups.png)
 
 ## Navigation
 
