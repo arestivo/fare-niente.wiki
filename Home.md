@@ -83,3 +83,11 @@ The code has been carefully added in small steps to allow students to understand
 * The _header_ template now outputs messages stored in the session.
 * Actions store messages in the session.
 * CSS was added to style the messages.
+
+### 10. Messages 
+
+[View](https://github.com/arestivo/fare-niente/tree/10-security
+
+* Added XSS protection [Changes](https://github.com/arestivo/fare-niente/commit/2a0275b4da2f99e9e12360efae47fd4570757746)
+* Random salt in passwords [Changes](https://github.com/arestivo/fare-niente/commit/528e5002c160aade62f4841629ad926faff79ece)
+* Added CSRF protection in action_delete_item [Changes](https://github.com/arestivo/fare-niente/commit/64558cc8bcf2277c5591a39e0f6d1253458c1ae6)
