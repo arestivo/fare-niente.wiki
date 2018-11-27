@@ -70,7 +70,7 @@ The code has been carefully added in small steps to allow students to understand
 * New functions that modify data in the database were added in the _database_ folder.
 
 ### 8. Ajax 
-[View](https://github.com/arestivo/fare-niente/tree/8-ajax | [Changes](https://github.com/arestivo/fare-niente/commit/4d9973c88ff026e8b131ffe6c52d2f4e60ce4ebc)
+[View](https://github.com/arestivo/fare-niente/tree/8-ajax) | [Changes](https://github.com/arestivo/fare-niente/commit/4d9973c88ff026e8b131ffe6c52d2f4e60ce4ebc)
 
 * An _api_ folder was added for Ajax requests.
 * A _js_ folder was created to store Javascript code.
@@ -78,7 +78,7 @@ The code has been carefully added in small steps to allow students to understand
 
 ### 9. Messages 
 
-[View](https://github.com/arestivo/fare-niente/tree/9-messages | [Changes](https://github.com/arestivo/fare-niente/commit/cde20916d89b203ee7938eabca744aa182b216d5)
+[View](https://github.com/arestivo/fare-niente/tree/9-messages) | [Changes](https://github.com/arestivo/fare-niente/commit/cde20916d89b203ee7938eabca744aa182b216d5)
 
 * The _header_ template now outputs messages stored in the session.
 * Actions store messages in the session.
@@ -86,7 +86,7 @@ The code has been carefully added in small steps to allow students to understand
 
 ### 10. Messages 
 
-[View](https://github.com/arestivo/fare-niente/tree/10-security
+[View](https://github.com/arestivo/fare-niente/tree/10-security)
 
 * Added XSS protection [Changes](https://github.com/arestivo/fare-niente/commit/2a0275b4da2f99e9e12360efae47fd4570757746)
 * Random salt in passwords [Changes](https://github.com/arestivo/fare-niente/commit/528e5002c160aade62f4841629ad926faff79ece)
