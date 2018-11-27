@@ -84,7 +84,7 @@ The code has been carefully added in small steps to allow students to understand
 * Actions store messages in the session.
 * CSS was added to style the messages.
 
-### 10. Messages 
+### 10. Security
 
 [View](https://github.com/arestivo/fare-niente/tree/10-security)
 
